@@ -1,33 +1,21 @@
-# Project Budget Management — Site promotionnel
+# Project Budget Management — site vitrine
 
-Ce projet contient :
-- `index.html` : site promotionnel public responsive en français
-- `admin/index.html` : maquette de panneau d’administration
-- `downloads/` : dossier prévu pour le fichier APK
+Site vitrine responsive en français, avec une page d’administration statique de démonstration.
 
-## Publication gratuite sur GitHub Pages
+## Structure
+- `index.html` : page publique de présentation
+- `style.css` : styles responsive
+- `script.js` : interactions légères
+- `admin/index.html` : maquette d’administration (pas de connexion ni de statistiques réelles)
+- `downloads/app.apk` : emplacement prévu pour le fichier APK
 
-1. Créez un dépôt GitHub nommé `username.github.io` (remplacez `username` par votre identifiant GitHub).
-2. Importez les fichiers et dossiers de ce projet à la racine du dépôt.
-3. Dans GitHub : **Settings → Pages** puis choisissez **Deploy from a branch**, branche `main`, dossier `/root`.
-4. Enregistrez et attendez la publication. Le site sera accessible à `https://username.github.io/`.
+## Publier avec GitHub Pages
+Dans le dépôt GitHub : **Settings → Pages → Deploy from a branch**, choisir `main` et `/(root)`, puis enregistrer.
 
-## Activer le téléchargement APK
+## Important — limites de la maquette
+GitHub Pages héberge des fichiers statiques. La page `/admin` n’est pas protégée et ne doit pas être considérée comme un espace privé. Elle ne collecte pas les visites ou téléchargements. Pour une administration réelle, ajouter un backend, une authentification sécurisée et une base de données. Ne pas publier de secrets, mots de passe ou données confidentielles dans ce dépôt.
 
-1. Placez votre APK dans `downloads/`, par exemple `downloads/project-budget-management.apk`.
-2. Dans `index.html`, trouvez `const APK_URL = "";` et remplacez par :
-   `const APK_URL = "downloads/project-budget-management.apk";`
-3. Mettez à jour `APP_VERSION`, `APK_SIZE` et `UPDATED`.
+## Ajouter l’APK
+Déposer le fichier APK final dans `downloads/` et le nommer `app.apk`. Le bouton de téléchargement pointe vers `downloads/app.apk`.
 
-## Limites importantes de la maquette Admin
-
-La page `/admin` est uniquement une maquette visuelle fonctionnelle localement :
-- pas de vraie authentification administrateur ;
-- les paramètres sont sauvegardés dans le navigateur local uniquement ;
-- le compteur n’est pas un compteur global de téléchargements.
-
-Pour un panneau réellement privé, des paramètres publiés sur le site et des statistiques globales, il faut ajouter une API/base de données et une authentification (par exemple Supabase ou Firebase). Ne saisissez aucun mot de passe ou secret dans les fichiers HTML publics.
-
-## Personnalisation
-
-Modifiez les textes, fonctionnalités, coordonnées de support et captures d’écran dans `index.html`. Le visuel de tableau de bord présent est une illustration fictive à remplacer par des captures réelles de l’application.
+Les chiffres présents dans les visuels du site public sont explicitement des exemples illustratifs et ne décrivent pas des données réelles.
